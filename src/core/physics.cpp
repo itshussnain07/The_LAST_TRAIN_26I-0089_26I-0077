@@ -146,3 +146,4 @@ bool removeItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, cha
     }
     return false;
 }
+
