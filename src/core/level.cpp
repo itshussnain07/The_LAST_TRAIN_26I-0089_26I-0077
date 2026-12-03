@@ -337,3 +337,4 @@ const char* getEntityName(char entitySymbol)
         default: return "Unknown Entity";
     }
 }
+
